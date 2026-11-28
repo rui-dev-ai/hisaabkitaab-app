@@ -1,7 +1,7 @@
 // ---------------------------------------------------------------
 // SETTINGS: change these if you need to
 // ---------------------------------------------------------------
-const APK_FILE = "apk/HisaabKitaab-AI.apk";   // where the APK lives in this repo
+const APK_FILE = "https://github.com/rui-dev-ai/hisaabkitaab-app/releases/latest/download/HisaabKitaab-AI.apk";
 const APP_VERSION = "1.0.0";
 const SOURCE_REPO = "hisaabkitaab-ai";          // name of your main code repo on GitHub
 // ---------------------------------------------------------------
