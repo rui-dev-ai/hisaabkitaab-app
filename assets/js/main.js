@@ -7,7 +7,7 @@ const SOURCE_REPO = "hisaabkitaab-ai";          // name of your main code repo o
 // ---------------------------------------------------------------
 
 // Download links
-document.querySelectorAll('a[href="apk/HisaabKitaab-AI.apk"]').forEach(a => a.setAttribute("href", APK_FILE));
+document.querySelectorAll('a[href="apk/HisaabKitaab-AI.apk"]').forEach(a => { a.setAttribute("href", APK_FILE); a.removeAttribute("download"); });
 document.getElementById("apk-version").textContent = "Version " + APP_VERSION;
 
 // QR code that points to the APK (so judges can scan it from the laptop screen)
